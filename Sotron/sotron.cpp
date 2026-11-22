@@ -37,4 +37,5 @@ int main()
     }
 
     fout << RASP;
+    return 0;
 }
