@@ -30,7 +30,7 @@ bool verif(int n, int l, int k)
     }
 
     if (xmax - xmin <= l && ymax - ymin <= l)  return true;
-    if (k == 1) eturn false;
+    if (k == 1) return false;
 
     int X[4] = {xmin, xmin, xmax - l, xmax - l};
     int Y[4] = {ymin, ymax - l, ymin, ymax - l};
@@ -61,7 +61,7 @@ int main()
 {
     fin >> n;
 
-    for (int i = 1; i <= n; i++) fin >> v[3][i].x >> v[3][i].y;=
+    for (int i = 1; i <= n; i++) fin >> v[3][i].x >> v[3][i].y;
 
     int st = 0, dr = 50000;
     int sol = 50000;
